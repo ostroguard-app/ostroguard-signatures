@@ -1,0 +1,7 @@
+# from 14 to 15
+D+ 0512yodprokla.com Malware-C2
+D+ 7bj7bbzh.dralanmacdonald.com Malware
+D+ denholme.org Malware
+D+ dralanmacdonald.com Malware
+D+ jo0nl06v.denholme.org Malware
+D+ prokla0512yod.com Malware-C2

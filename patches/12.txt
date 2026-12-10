@@ -1,0 +1,5 @@
+# from 11 to 12
+D+ haryana.coe-iot.com Malware
+D+ jimmjatrial.screenconnect.com Malware
+D+ nhfchurch.screenconnect.com Malware
+D+ o.bapakjp.org Malware-C2
