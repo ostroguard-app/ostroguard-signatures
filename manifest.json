@@ -1,17 +1,17 @@
 {
-  "version": 22,
-  "date": "2026-12-10",
-  "count": 3418,
-  "sha256": "ab552401b4a1bf6b09eea38a50ed99d937c86dcbb926f97d3142170693442f60",
+  "version": 23,
+  "date": "2026-12-11",
+  "count": 3429,
+  "sha256": "f484116a735fb634b5dbec18ef8b5b12a9375bb5daaf59a5f64baf0a459584fc",
   "file": "signatures.txt",
   "domains": {
-    "count": 168732,
-    "sha256": "0d2c94d725ac9248c6a61036d4e81884f312763591c3c59a49fe779e3a789df2",
+    "count": 171290,
+    "sha256": "a626cbc7f6e71acb021e7546f679790df84de555f276986852a46546cd9a5f2f",
     "file": "domains.txt"
   },
   "windows": {
-    "count": 1815,
-    "sha256": "a7cc6a613dccbfb5c3a27bad6ddf878be9d8b65f45d3d15665a35538141c1f5f",
+    "count": 2319,
+    "sha256": "301ca723eb6ff8869eb85104e0562669fc1f8e5fbb5c26a7dad9d70a473589a9",
     "file": "signatures-win.txt"
   },
   "windows_base": {
