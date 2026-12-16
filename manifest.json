@@ -1,17 +1,17 @@
 {
-  "version": 25,
-  "date": "2026-12-13",
-  "count": 3465,
-  "sha256": "6941df3a655a1197aad2dfab5da88657d7210d38a8e9358bdff2fe962c656cae",
+  "version": 26,
+  "date": "2026-12-16",
+  "count": 3565,
+  "sha256": "6dfea3c31e186c3a67ff100ea08f36d008553ce3c4698de62a0d36cf38620e5e",
   "file": "signatures.txt",
   "domains": {
-    "count": 175025,
-    "sha256": "19dbeeba5efe925dbfd4e9fca1d57767356924b337e5e29df6afb5c29f85c3c8",
+    "count": 179571,
+    "sha256": "b012671a72c1a50b70c403dc6560e712b9c4f3871a45285fc43f14a5222bbcae",
     "file": "domains.txt"
   },
   "windows": {
-    "count": 2560,
-    "sha256": "99395c945cb0672a9bac739d788510e486f977515adeba3d05495f97db334dc1",
+    "count": 3643,
+    "sha256": "759fae40feb61ac519c67f7f7546da2173d0143b91f1a6b243c654e28c48e0fe",
     "file": "signatures-win.txt"
   },
   "windows_base": {
@@ -33,8 +33,8 @@
     "date": "2026-12-05"
   },
   "extra_domains": {
-    "count": 108721,
-    "sha256": "714210d17a0825c4c122e7a1b12d88923dcf6326e4303fd99e601d6e8cbb83bb",
+    "count": 108711,
+    "sha256": "110c7f3cd3a44cea90a4460c2a09d8f3b6ba68e31462c0d99b42d26a38975db8",
     "file": "domains-extra.txt"
   },
   "patches_from": 6
