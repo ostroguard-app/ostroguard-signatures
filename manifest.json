@@ -1,17 +1,17 @@
 {
-  "version": 35,
-  "date": "2026-12-28",
-  "count": 3923,
-  "sha256": "f7bfdc581ec99d17b548174ba2f0d9d4c30a1646709bd3aca9f41929167a9905",
+  "version": 36,
+  "date": "2026-12-29",
+  "count": 3985,
+  "sha256": "20362e33fec72b2b281147d64e6d1de2c39a9d1c62a3207367f7eb82296ddf8f",
   "file": "signatures.txt",
   "domains": {
-    "count": 201193,
-    "sha256": "a0c74ceec22d8dd2584e7f22a094a441f248781d99ab96c83ca16fd69303deed",
+    "count": 203068,
+    "sha256": "63127d8edd162f6e4445e1437e0026b19b0687bd6a76a9363d4cc849de438c37",
     "file": "domains.txt"
   },
   "windows": {
-    "count": 4807,
-    "sha256": "dcb1a30bc68a35760b4af7f411339be9943d0dac8d19acd279884eedf64be70c",
+    "count": 4898,
+    "sha256": "1e90874f8ca282644703c837e0025b90fc6dd2f4cd8a33067a7423aadff492fb",
     "file": "signatures-win.txt"
   },
   "windows_base": {
@@ -21,11 +21,11 @@
     "date": "2026-12-05"
   },
   "windows_rules": {
-    "count": 2890,
-    "sha256": "d4582e0b2e1289caa1d5ae10960b7db7c8ff454a248b3600edc02e42a7fbbbfe",
+    "count": 2893,
+    "sha256": "6621d76f598d47321427ec26c331c2cf20bfd813b943be9b8414c406dcfd61af",
     "file": "rules-win.yar",
-    "source": "20261220",
-    "date": "2026-12-21"
+    "source": "20261227",
+    "date": "2026-12-29"
   },
   "windows_model": {
     "sha256": "9105bbd4f4ce54577c26e1906aec0304873153a8af7d280ea617521edddee88e",
@@ -33,8 +33,8 @@
     "date": "2026-12-05"
   },
   "extra_domains": {
-    "count": 108726,
-    "sha256": "75ed2c60573e7917ee0a1a92209cbc077a7ee051c69a4037e7a955c7a9cdff21",
+    "count": 108734,
+    "sha256": "150cae2740a86231b9759223805fe7683e92aeff0b83896966f170cb4b6e41b8",
     "file": "domains-extra.txt"
   },
   "patches_from": 6
