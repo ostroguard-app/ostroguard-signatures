@@ -2731,6 +2731,7 @@ a.faymobi.com Ads
 a.fiksu.com Ads
 a.fox.com Ads
 a.gaytube.com Adult
+a.gdfsnt.com Ads
 a.global.msads.net Ads
 a.goember.com Ads
 a.gotube.me Adult
@@ -4460,7 +4461,6 @@ adcfg.intowow.com Ads
 adchimp.com Ads
 adchoice.com Ads
 adck.crooz.jp Ads
-adclick.com Ads
 adclick.g.doubleclick.net Ads
 adclick.hit.gemius.pl Ads
 adclickservice.com Ads
@@ -5003,7 +5003,6 @@ adrianwaldock.plus.com Ads
 adristarter.eu Adult
 adriver.ru Ads
 adroitpmps.com Ads
-adrolays.de Ads
 adroll.com Ads
 adrotate.de Ads
 adrotate.net Ads
@@ -5039,11 +5038,9 @@ ads-g.juicyads.com Adult
 ads-game-187f4.firebaseapp.com Ads
 ads-i2i.jp Ads
 ads-img.mozilla.org Ads
-ads-impressions.com Ads
 ads-lfi3olnec7fr.stackpathdns.com Ads
 ads-marketing-vivofs.vivo.com.cn Ads
 ads-mediafin.adhese.com Ads
-ads-monitor.xyz Ads
 ads-nrc.adhese.com Ads
 ads-pebblemedia.adhese.com Ads
 ads-platform.zalo.me Ads
@@ -6211,7 +6208,6 @@ ads.zamunda.se Ads
 ads.zascdn.me Ads
 ads.zedo.com Ads
 ads.zeusclicks.com Ads
-ads.zorvec.name Ads
 ads.ztod.com Ads
 ads.zunia.vn Ads
 ads.zynga.com Ads
@@ -6759,7 +6755,6 @@ adserver.ro Ads
 adserver.sandbox.cxad.cxense.com Ads
 adserver.sanomawsoy.fi Ads
 adserver.sciflicks.com Ads
-adserver.scr.sk Ads
 adserver.seniorfriendfinder.com Ads
 adserver.sextracker.com Adult
 adserver.shadow.snapads.com Ads
@@ -6852,6 +6847,7 @@ adserving.autotrader.com Ads
 adserving.fyi-marketing.com Ads
 adserving.speedshiftmedia.com Ads
 adserving.unibet.com Ads
+adservingfactory.com Ads
 adservingfront.com Ads
 adservingvpc-1239633584.eu-west-1.elb.amazonaws.com Ads
 adservone.com Ads
@@ -7816,7 +7812,6 @@ affbo.fb88aff.com Gambling
 affec.tv Ads
 affect3d.com Adult
 affect3dstore.com Adult
-affectionknit.com Ads
 affi-ecp.heydouga.com Adult
 affil.jp Ads
 affilcrtopcolle.112.2o7.net Ads
@@ -8055,6 +8050,7 @@ ags.hobby.porn Adult
 agstracker.com Ads
 agt.distinctrobin.com Ads
 agt.net Ads
+agt.p.360.cn Ads
 agwebshots.112.2o7.net Ads
 agyahooag.112.2o7.net Ads
 ah-ha.com Ads
@@ -9210,7 +9206,6 @@ amgpprod.112.2o7.net Ads
 amiarajem.camgirl-news.com Adult
 amibajuuzag.blog26.fc2.com Adult
 amibooru.booru.org Adult
-amidsttruly.com Ads
 amigoporn.net Adult
 amilfthing.fun Adult
 amilova.com Adult
@@ -9275,7 +9270,6 @@ ampmetrics.engadget.com Ads
 ampmetrics.techcrunch.com Ads
 ampower.me Ads
 amprtc.media.net Ads
-ampscamp.net Ads
 amptrack.dailymail.co.uk Ads
 amputeebrittney.com Adult
 amresim.site Adult
@@ -9628,6 +9622,7 @@ analytics.evn.com.vn Ads
 analytics.ewz.ch Ads
 analytics.explus.vn Ads
 analytics.ext.go-tellm.com Ads
+analytics.falais.com Ads
 analytics.ff.avast.com Ads
 analytics.firstcitizens.com Ads
 analytics.fishtrack.com Ads
@@ -9836,7 +9831,6 @@ analytics.zg-api.com Ads
 analytics.ziftsolutions.com Ads
 analytics.zim.vn Ads
 analyticsapi.bsbportal.com Ads
-analyticsapi.happypancake.net Ads
 analyticsengine.s3.amazonaws.com Ads
 analyticsnew.overwolf.com Ads
 analyticsresults.bildungsforum.datev.de Ads
@@ -12377,7 +12371,6 @@ aseos.nudepichost.com Adult
 asertukko.angelfire.com Adult
 aserv.motorsgate.com Ads
 asevent.ru Adult
-asewlfjqwlflkew.com Ads
 asexbox.com Adult
 asexclips.com Adult
 asexon.com Adult
@@ -13872,7 +13865,6 @@ bachelorettepartiesinphiladephia.com Adult
 bachhoa88.com Gambling
 back.dog Ads
 backalleyblowjobs.com Ads
-backbeatmedia.com Ads
 backblaze.xn--ygba1c.chat Adult
 backdoor.thumblogger.com Adult
 backdoorlesbians.com Adult
@@ -15208,7 +15200,6 @@ berlinairportcorporateprd.112.2o7.net Ads
 berlinprotocols.shop Ads
 berndsbumstipps.net Adult
 bernoussiphone.com Ads
-berp.com Ads
 berryen.com Ads
 berryporn.com Adult
 berrytots.com Ads
@@ -16876,6 +16867,7 @@ bluelithium.com Ads
 bluemountain1.com Ads
 bluemountain2.com Ads
 bluemoviestube.com Adult
+bluenest.net Ads
 bluepartner.fr Ads
 blueporn.pro Adult
 blueporns.com Adult
@@ -19858,7 +19850,6 @@ cbstv.us.intellitxt.com Ads
 cbt5.sdalfurqanjember.sch.id Ads
 cbtopsites.com Ads
 cbwebcams.com Adult
-cbzxy.com Ads
 cc-dt.com Ads
 cc.adingo.jp Ads
 cc.ashemaletube.com Adult
@@ -22918,7 +22909,6 @@ checkerviet.us Adult
 checkfreevideos.net Ads
 checkgaigoi.xyz Adult
 checkgaiviet.us Adult
-checkmyimp.com Ads
 checkout360now.net Ads
 checkoutmychick.com Adult
 checkpics.com Ads
@@ -23105,7 +23095,6 @@ chip.de.intellitxt.com Ads
 chip.popmarker.com Ads
 chisholmbet.com Gambling
 chithra629.site Ads
-chitika.net Ads
 chiyih.com Ads
 chlcotrk.com Ads
 chloelamour.com Adult
@@ -23631,6 +23620,7 @@ clickcdn.shareaholic.com Ads
 clickcease.com Ads
 clickclick.com Ads
 clickdensity.com Ads
+clickedyclick.com Ads
 clicker.chiaki.vn Ads
 clickflow.net Adult
 clickfunnels.com Ads
@@ -25589,7 +25579,6 @@ covergt.com Ads
 coverporn.com Adult
 coverstory.info Adult
 covertjapan.com Adult
-cowbelltime.com Ads
 cowboy.contextuads.com Ads
 cowcotland.fr.intellitxt.com Ads
 cowsex.com Adult
@@ -25674,7 +25663,6 @@ cqwallpaper.com Ads
 cra-arc-gc-ca.noads.biz Ads
 cra-documents.ca Ads
 cra-etransfer.online Ads
-crabbychin.com Ads
 crabporn.com Adult
 crackbabes.net Adult
 cracked.to Adult
@@ -26454,7 +26442,6 @@ curvylesbianporn.com Adult
 curvymaturepics.com Adult
 curvyteenpics.com Adult
 curvyteenslut.com Adult
-cushiondrum.com Ads
 custom-wrs.api.responsys.net Ads
 custom.videosz.com Adult
 custom.yieldify.com Ads
@@ -27571,6 +27558,7 @@ dditscdn.com Adult
 ddl.okgoodmobi.com Ads
 ddorfprivat.de Adult
 ddreams.cc Adult
+ddss2pw3crvyqbgoamxpil5zuq0vsdtm.lambda-url.eu-north-1.on.aws Ads
 ddt4all.com Ads
 ddtblrnude.club Adult
 ddvdja.angelfire.com Adult
@@ -28819,7 +28807,6 @@ diazepam.shengen.ru Ads
 dibujosparaimprimir.net Adult
 dicarlotrack.com Ads
 dicdn.bigfuck.tv Adult
-dicecandies.com Ads
 dicestrike.com Gambling
 dichvuketoanhn.net Adult
 dick-n-jane.com Adult
@@ -29085,7 +29072,6 @@ discountads.net Ads
 discountclick.com Ads
 discountedporn.com Adult
 discounts.2021cheapsaleonline.com Adult
-discover-tech.io Ads
 discovercard.112.2o7.net Ads
 discoverdemo.com Ads
 discoverecommerce.tt.omtrdc.net Ads
@@ -29550,7 +29536,6 @@ dopestore.pl Ads
 doporn.cc Adult
 doppel-anal.net Adult
 dopravne-ihriska.sk Adult
-doqpm.click Ads
 dora-games.info Adult
 dorcel.com Adult
 dorcelcash.com Adult
@@ -32807,6 +32792,7 @@ events-collector-api.viacom.tech Ads
 events-collector.spot.im Ads
 events-eu.freshsuccess.com Ads
 events-stream-svc.usw2.cordial.com Ads
+events-temp.artlist.io Ads
 events-us-east-1.ipredictive.com Ads
 events-us-west-2.ipredictive.com Ads
 events-us.freshsuccess.com Ads
@@ -33958,6 +33944,7 @@ fastcounter.linkexchange.net Ads
 fastcounter.linkexchange.nl Ads
 fastdownload10.com Ads
 fasterfiles.net Ads
+fastertrain.com Ads
 fastfixing.tech Ads
 fastg8.pool.iponweb.net Ads
 fastgate.top Adult
@@ -40637,6 +40624,7 @@ grahamwoolnough.com Adult
 graias.com Adult
 graizoah.com Ads
 gramateurs.com Adult
+grammarbaby.com Ads
 grampics.com Adult
 gramponante.com Adult
 gran-posicion.porn-hdtube.ru Adult
@@ -45601,7 +45589,6 @@ ict-peces.eu Adult
 icydk.us.intellitxt.com Ads
 icygrovejn.com Ads
 icyhivemy.name Ads
-icywinter.com Ads
 id-cdn.effectivemeasure.net Ads
 id-gmtdmp.mookie1.com Ads
 id-unconfirmeduser.frge.io Ads
@@ -48758,7 +48745,6 @@ immediateeurax360.com Ads
 immediateeuraxai.com Ads
 immediatelyfast.com Ads
 immediatemedia.amp.permutive.com Ads
-immensehoney.com Ads
 immerporno.com Adult
 immobili.oewabox.at Ads
 immobiliare-ruscigni.com Adult
@@ -50046,7 +50032,6 @@ ip-info.ff.avast.com Ads
 ip.casalemedia.com Ads
 ip.itracker360.com Ads
 ip.nuggad.net Ads
-ip.ro Ads
 ip1.ads.stickyadstv.com.akadns.net Ads
 ip1.cdn.stickyadstv.com.akadns.net Ads
 ip1.imgporn.to Adult
@@ -55519,6 +55504,7 @@ lightbet.com Gambling
 lightboxcdn.com Ads
 lightcloud.pl Ads
 lightcontest.com Ads
+lighteatery.com Ads
 lighthouseangels.net Adult
 lightning.cnn.com Ads
 lightspeedcash.com Ads
@@ -61804,6 +61790,7 @@ moonbootpolska.com Ads
 moonbootpolskapl.com Ads
 moonbrick.com Adult
 moonhotlink.com Adult
+moonwager.com Ads
 moosh.pt Gambling
 moozporn.com Adult
 mopedar.com Adult
@@ -62470,7 +62457,6 @@ mtrcs.samba.tv Ads
 mtrcss.com Ads
 mtree.com Adult
 mtrpr.com Adult
-mtrtb.com Ads
 mtruyen18.com Adult
 mtrx.go.sonobi.com Ads
 mttag.com Ads
@@ -63018,7 +63004,6 @@ mylifeinmiami.com Adult
 mylike.co.uk Ads
 mylivejasmin.org Ads
 mylivesex.xxx Adult
-myloginpages.b-cdn.net Ads
 mylotto.co.nz Gambling
 mylottoadserv.com Ads
 mylovecards.com Ads
@@ -63259,7 +63244,6 @@ myvintagesex.com Adult
 myvirginity.com Adult
 myvisualiq.net Ads
 myway.com Ads
-myweb3id.io Ads
 mywebcam-model.com Adult
 mywebcamsluts.com Adult
 mywebgirls.tv Adult
@@ -64338,6 +64322,7 @@ newpsite.com Adult
 newre-conversions.clickmeter.com Ads
 news-37876-mshome.com Ads
 news-389767-mshome.com Ads
+news-bobeho.com Ads
 news-cdn.site Ads
 news-finances.com Ads
 news-flash.net Ads
@@ -66392,7 +66377,6 @@ offers.cdn.natpal.com Ads
 offers.cloackp.com Ads
 offers.gateway-lts450.com Ads
 offers.impower.com Ads
-offers.ltsc-has.com Ads
 offers.nordvpn.com Ads
 offers.propellerads.com Ads
 offers.royalvegascasino.com Ads
@@ -67609,6 +67593,7 @@ otherlevels.com Ads
 otherossettlement.com Ads
 otherprofit.com Ads
 otheve.beacon.qq.com Ads
+otidapi.com Ads
 otletdivak.hu Ads
 otnosheniya-kiv.ru Adult
 otodrali.ru Adult
@@ -71451,7 +71436,6 @@ plasmid904.site Ads
 plassextube.com Adult
 plasticker.fr Ads
 plastikon-kratki.pl Ads
-platc-tester.com Ads
 platform-api.sharethis.com Ads
 platform-cdn.sharethis.com Ads
 platform.atdnetwork.com Ads
@@ -76035,7 +76019,6 @@ pracownia-finansowa.pl Ads
 pracowniekomputerowe.pl Ads
 practeddagek.club Ads
 practicehazard.com Ads
-praddpro.de Ads
 prague-spot.com Adult
 praize19791.duckdns.org Ads
 praktijkewalts.info Ads
@@ -80641,6 +80624,8 @@ s.mobclix.com Ads
 s.mopub.com Ads
 s.net-public.com Ads
 s.ntv.io Ads
+s.ocado.com Ads
+s.onlinharshmadia.com Ads
 s.only-brunettes.com Adult
 s.optnx.com Ads
 s.oroll.com Ads
@@ -82276,7 +82261,6 @@ sendfwd.com Ads
 sendhtml.net Ads
 sendingurl.com Ads
 sendingurl.net Ads
-sendmepixel.com Ads
 sendnudeselfie.com Adult
 sendori.com Ads
 sendspace.pl Ads
@@ -82525,6 +82509,7 @@ serwisy.gremimedia.pl Ads
 sesame.bg Gambling
 sesbet.com Gambling
 sesrotes.com Adult
+session-replay.browser-intake-datadoghq.com Ads
 session.bugsnag.kindle.amazon.dev Ads
 sessionapi.veinteractive.com Ads
 sessionapihk.veinteractive.com Ads
@@ -85009,6 +84994,7 @@ shpok.cc Adult
 shpok.pro Adult
 shqfree.com Adult
 shramet0room0masr0elhob.wordpress.com Adult
+shredform.com Ads
 shrek.6.cn Ads
 shrillspoon.com Ads
 shrimahaveercollege.com Ads
@@ -85119,6 +85105,7 @@ silkengirl.com Adult
 silkengirl.net Adult
 silkyangels.com Adult
 silkymood.com Ads
+sillyconfusion.com Ads
 sillyflowermachine.com Adult
 sillyscrew.com Ads
 silver-fir.cd.segmentapis.com Ads
@@ -86650,7 +86637,6 @@ somethingawful.crwdcntrl.net Ads
 sometrics.netapp.com Ads
 somi.tiktokclaim.eu Ads
 sommalombardo.info Adult
-somniture.stuff.co.nz Ads
 somoaudience.com Ads
 sompuserve.com Ads
 somuchrain.com Ads
@@ -87426,6 +87412,7 @@ sssiindia.com Adult
 sstatic1.histats.com Ads
 sstats.adobe.com Ads
 sstats.teenvogue.com Ads
+sstrk.printemps.com Ads
 ssum-sec.casalemedia.com Ads
 ssum-sec.casalemedia.com.edgekey.net Ads
 ssum.casalemedia.com Ads
@@ -89690,6 +89677,7 @@ synchrobox.adswizz.com Ads
 synchronyglobalprod.112.2o7.net Ads
 synchroscript.deliveryengine.adswizz.com Ads
 syncingprocess.com Ads
+synctrack.io Ads
 syndicated.mondominishows.com Ads
 syndication-evo.exoclick.com Ads
 syndication.adlinknetwork.vn Ads
@@ -89838,6 +89826,7 @@ t.cfjump.com Ads
 t.channeladvisor.com Ads
 t.chartboost.com Ads
 t.clips4sale.com Adult
+t.co Ads
 t.contentsquare.net Ads
 t.d.adup-tech.com Ads
 t.d.ants.vn Ads
@@ -90308,7 +90297,6 @@ takeone-nagoya.com Adult
 takeoneaudio.jp Ads
 takepornmovies.com Adult
 takesextube.com Adult
-takethatad.com Ads
 takevan.com Adult
 takexxxmovies.com Adult
 takezoo.com Adult
@@ -92969,7 +92957,6 @@ tlehunter.com Adult
 tlio.forskningsnytt.info Ads
 tlporn.com Adult
 tls.dxsvr.com Ads
-tls.telemetry.swe.quicinc.com Ads
 tlsext.com Adult
 tlvmedia.com Ads
 tlx.3lift.com Ads
@@ -93563,6 +93550,7 @@ topsites.naturalangels.com Adult
 topsites24.net Adult
 topsiteuri.ro Adult
 topsocialite.us.intellitxt.com Ads
+topsolutions.ttrk.io Ads
 topspeed.us.intellitxt.com Ads
 topsport.com.au Gambling
 topsport.lt Gambling
@@ -94240,6 +94228,7 @@ tracker.brainsins.com Ads
 tracker.bt.uol.com.br Ads
 tracker.cdnbye.com Ads
 tracker.cl1.fidelizador.com Ads
+tracker.clawodoo.com Ads
 tracker.clicktrade.com Ads
 tracker.colatv88xb.cc Ads
 tracker.consumerpackage.net Ads
@@ -94263,6 +94252,7 @@ tracker.leadenhancer.com Ads
 tracker.marinsm.com Ads
 tracker.mattel.com Ads
 tracker.mca-analytics.com Ads
+tracker.metricool.com Ads
 tracker.mmdlv.it Ads
 tracker.mozo.com.au Ads
 tracker.nbcuas.com Ads
@@ -94345,6 +94335,7 @@ tracking.dsmmadvantage.com Ads
 tracking.dtiserv2.com Ads
 tracking.eclick.vn Ads
 tracking.edvisors.com Ads
+tracking.effinity.fr Ads
 tracking.engagedigitalmedia.com Ads
 tracking.epicgames.com Ads
 tracking.ero-advertising.com Ads
@@ -94953,10 +94944,12 @@ trk.bc.shutterfly.com Ads
 trk.cachemetracking.com Ads
 trk.cetrk.com Ads
 trk.clinch.co Ads
+trk.cultura.com Ads
 trk.email.supportlivecam.com Adult
 trk.emt.stripchat.com Adult
 trk.enecto.com Ads
 trk.etrigue.com Ads
+trk.gamebassadors.network Ads
 trk.games-to-run123.com Ads
 trk.hot-mob.com Ads
 trk.in25app.com Ads
@@ -94971,6 +94964,7 @@ trk.staging.123c.vn Ads
 trk.superads.cn Ads
 trk.techtarget.com Ads
 trk.tidaltv.com Ads
+trk.verify-session.com Ads
 trk.vidible.tv Ads
 trk.wdacashtrk.com Ads
 trk.wizzdeal.trade Ads
@@ -94984,6 +94978,7 @@ trkn.us Ads
 trkoptimizer.com Ads
 trkplus.info Ads
 trkpnt.ongage.net Ads
+trkr.aso1.net Ads
 trkr1.com Ads
 trkweb.clinch.co Ads
 trmit.com Ads
@@ -95885,6 +95880,7 @@ tvporn.net Adult
 tvpornb.com Adult
 tvrails.com Ads
 tvrezka.link Adult
+tvscipixel.com Ads
 tvseriesfinale.us.intellitxt.com Ads
 tvshowslist.com Ads
 tvshowsnow.tvmax.hop.clickbank.net Ads
@@ -96618,6 +96614,7 @@ unifiedbidding.ad.smaato.net Ads
 unifomushop.com Ads
 uniform-porn.net Adult
 uniform.jerkoffgalleries.com Adult
+unifybots.com Ads
 unigetui.com Ads
 unigetuisoftware.com Ads
 uniguide.fr Ads
@@ -99411,7 +99408,6 @@ virtualsurfer.com Ads
 virtualszex.hu Adult
 virtualszexde.xvix.eu.hu Adult
 virtualtaboo.com Adult
-virtualvincent.com Ads
 virtualxporn.com Adult
 virtuangels.com Adult
 virtumundo.com Ads
@@ -100086,6 +100082,7 @@ vtrahetut.porn Adult
 vtranny.com Adult
 vtrdn-wjdav.ads.tremorhub.com Ads
 vtrk.doubleverify.com Ads
+vtrk.dv.tech Ads
 vtube.mobi Adult
 vu-betredirect1.com Ads
 vu.adschoom.com Ads
@@ -101583,6 +101580,7 @@ wikiporno.org Adult
 wikiporntube.net Adult
 wikipornxxx.com Adult
 wikipu.wiki Adult
+wikiquotations.com Ads
 wikisexguide.com Adult
 wikismut.com Adult
 wild-babes.com Adult
@@ -108365,6 +108363,7 @@ zhihu-web-analytics.zhihu.com Ads
 zhirok.com Adult
 zhiziyun.com Ads
 zhunhesh.com Ads
+zia3ph73sfg2pvluatihzxqeoi0jhaoz.lambda-url.eu-north-1.on.aws Ads
 zickenstube.ch Adult
 zielonakaruzela.pl Ads
 zielonewariacje.pl Ads
